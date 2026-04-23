@@ -1,0 +1,765 @@
+﻿<!DOCTYPE html>
+<html lang="da" translate="no" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="google" content="notranslate">
+    <title>FP9 FOLKESKOLENS PRØVER</title>
+
+    <link rel="stylesheet" href="css/tools.css" type="text/css" />
+    <link rel="stylesheet" href="css/mathquill.css" type="text/css" />
+    <link rel="stylesheet" href="css/style.css?k=1" type="text/css" />
+    <link rel="stylesheet" media="print" href="css/print.css?k=1">
+    <link rel="stylesheet" href="css/builder.css?k=1" type="text/css" />
+
+    <script src="js/jquery.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/uvm-top-logos.js?k=1"></script>
+    <script src="js/uvm_html5_opgave_samlet.js"></script>
+    <script src="js/jquery.mousewheel.js"></script>
+
+    <script type="text/javascript" src="js/flowtype.js"></script>
+    <script type="text/javascript" src="js/video-player-subtitles.js"></script>
+    <script type="text/javascript" src="js/browser-detect.js"></script>
+    <script type="text/javascript" src="js/video-player-samlet.js"></script>
+    <script type="text/javascript" src="js/audio-player.js"></script>
+    <script type="text/javascript" src="js/imageSlider.js"></script>
+    <script type="text/javascript" src="js/jquery.tooltip.js"></script>
+    <script type="text/javascript" src="js/builder.js?k=1"></script>
+    <script type="text/javascript" src="js/builder-validate.js?k=1"></script>
+    <script type="text/javascript" src="js/mathquill.js"></script>
+
+    <script>
+        function RunBuilder() {
+            if (typeof Builder === "undefined") {
+                setTimeout(function () {
+                    RunBuilder();
+                }, 10);
+                return;
+            }
+        }
+        RunBuilder();
+    </script>
+</head>
+
+<body data-taskid="" data-fag="fs" style="visibility:hidden">
+    <div class="wrapper">
+        <!--End Top-->
+        <div class="main">
+            <div id="menuWrapper">
+                <div class="sub-title">
+                </div>
+                <div id="menu">
+                </div>
+
+                <!-- END MENU -->
+                <div id="taskNumber"></div>
+            </div>
+
+            <div id="content">
+                <div class="top">
+                    <div id="uvmLogo"><img src="images/uvm_logo_stuk.png" alt="" /></div>
+                </div>
+
+                <!-- Frontpage -->
+                <div class="PAGE" data-id="1" data-parentid="0" data-layout="0" data-menutekst="Forside">
+                    <div style="height:95px;">&nbsp;</div>
+                    <div>
+                        <div class="titleColor">
+                            Matematik
+                        </div>
+                        <br>
+                        <div class="content-text">
+                            <div class="headline">
+                                <div id="ordning">
+                                    Prøven med hjælpemidler
+                                </div>
+                                <div id="delprove">
+                                    Opgavehæfte
+                                </div>
+                                <div id="timeofexam">
+                                    Prøven varer 3 timer (180 minutter)<br>
+                                </div>
+                                <div id="dateofexam">
+                                    Mandag den 2. december 2024<br>
+                                    Kl. 10.00-13.00
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Mellemrum-->
+                <div class="PAGE" data-id="2" data-parentid="0" data-layout="0" data-menutekst=""></div>
+
+                <!--Vejledning-->
+                <div class="PAGE" data-id="3" data-parentid="0" data-layout="0" data-menutekst="Vejledning">
+					<p>
+                      Kære elev<br><br>
+                      Prøven består af 7 opgaver. Du har 3 timer til at løse dem.<br>Ved hver opgave står der, hvor mange point den højst kan give.<br>Prøven kan i alt højst give 59 point. Du bestemmer selv, hvilken rækkefølge du laver opgaverne i, og hvor lang tid du vil bruge på hver af dem.<br><br>
+                      Det er vigtigt, at du begrunder dine svar i <i>alle</i> opgaver.<br>Det betyder, at du i hver opgave skal vise eller forklare, hvordan du er nået frem til dit svar. Du kan fx begrunde dit svar med regneudtryk eller tegninger med tilhørende skriftlige forklaringer. Det kan være forskelligt fra opgave til opgave, hvordan du begrunder.<br><br>
+                      En del af de point, du kan få i hver opgave, kommer fra dine begrundelser.<br>I de fleste opgaver kan du ikke få det højeste antal point, hvis du ikke begrunder dit svar, selv om dine resultater er rigtige.<br><br>I nogle af opgaverne skal du beregne et antal eller en størrelse. I andre opgaver skal du vise, hvordan du finder frem til et bestemt resultat eller afgøre, om en påstand er sand eller falsk.<br><br>Der er også opgaver, hvor du skal løse et matematisk problem ved at undersøge. I disse opgaver forventer vi ikke, at du på forhånd kender en metode, du kan bruge til at løse problemet. Ordet ’undersøg’ signalerer, at du selv skal finde på en god måde at løse problemet på ved at bruge matematik, du kender.<br><br>
+                      God arbejdslyst.<br><br>
+                      Styrelsen for Undervisning og Kvalitet
+					</p>
+					<br><br><br>
+                </div>
+
+                <!--Mellemrum-->
+                <div class="PAGE" data-id="4" data-parentid="0" data-layout="0" data-menutekst=""></div>
+
+                <!--Opgave 1-->
+                <div class="PAGE" data-id="5" data-parentid="0" data-layout="0" data-menutekst="Opgave 1"
+                    style="display: table-cell; width: 955px;">
+                    <div class="box-group">
+                        <div class="group">
+                            <h1 class="box blue header-number border" style="margin-right:10px;">1</h1>
+                        </div>
+                        <div class="group fill">
+                            <span class="box fill blue border" style="padding:2px 6px;justify-content:space-between;">
+                                <h2 class="header-title">Svenske og danske kroner</h2>
+                                <span style="line-height: 28px;">Opgave 1 giver højst 9 point</span>
+                            </span>
+                        </div>
+                    </div>
+                    <br>
+
+                   <div>
+                        <table style="padding: 0rem 0rem 3rem 0rem;">
+                            <tbody>
+                                <tr>
+                                  <td style="vertical-align: top; width:40px;"></td>
+                                  <td style="width: 50%; padding-right: 30px; vertical-align: center;">
+                                      Emilies familie vil på indkøbstur til Sverige.<br>De taler om, at svenske kroner er mindre værd end danske kroner. 100 svenske kroner svarer til 66,08 danske kroner.
+                                  </td>
+                                  <td>
+                                      <img src="files/opg_1.jpg" alt="" width="100%">
+                                      <span style="font-size: 80%;font-style: italic;text-align: right;width: 100%;display: inline-block;">
+                                          Foto: Colourbox
+                                      </span>
+                                  </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div style="width: 100%;">
+                        <table style="padding: 0rem 0rem 3rem 0rem;">
+                            <tbody>
+                                <tr>
+                                    <td style="vertical-align: top; width: 42px;">
+                                        <span class="box blue"><b>1.1</b></span>
+                                    </td>
+
+                                    <td colspan="3">
+                                        <div style="padding-top:calc(0.1em + 2px);">Hvor mange danske kroner svarer 50 svenske kroner til?</div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <table style="padding: 0rem 0rem 3rem 0rem;">
+                            <tbody>
+                                <tr>
+                                    <td style="vertical-align: top; width: 42px;"><span
+                                            class="box blue"><b>1.2</b></span>
+                                    </td>
+
+                                    <td colspan="3">
+                                        <div style="padding-top:calc(0.1em + 2px);">Hvor mange danske kroner svarer 125 svenske kroner til?</div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <table style="padding: 0rem 0rem 3rem 0rem;">
+                            <tbody>
+                                <tr>
+                                    <td style="vertical-align: top; width: 42px;"><span
+                                            class="box blue"><b>1.3</b></span>
+                                    </td>
+
+                                    <td colspan="3">
+                                        <div style="padding-top:calc(0.1em + 2px);">Hvor mange danske kroner svarer <i>x</i> svenske kroner til?</div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <table style="padding: 0rem 0rem 3rem 0rem;">
+                            <tbody>
+                                <tr>
+                                    <p style="margin: 0px 0px 5px 50px; word-break: break-all;">Emilie vil finde en let måde at omregne priser fra svenske kroner til danske kroner.<br>
+                                    Hun påstår, at hun får prisen i danske kroner, hvis hun trækker cirka en tredjedel af prisen i svenske kroner fra.
+                                    </p>
+
+                                    <td style="vertical-align: top; width: 42px;"><span
+                                            class="box blue"><b>1.4</b></span>
+                                    </td>
+
+                                    <td colspan="3">
+                                        <div style="padding-top:calc(0.1em + 2px);">Har Emilie ret?
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+					<br><br><br>
+                </div>
+
+                <!--Opgave 2-->
+                <div class="PAGE" data-id="6" data-parentid="0" data-layout="0" data-menutekst="Opgave 2">
+                    <div class="box-group">
+                        <div class="group">
+                            <h1 class="box blue header-number border" style="margin-right:10px;">2</h1>
+                        </div>
+                        <div class="group fill">
+                            <span class="box fill blue border" style="padding:2px 6px;justify-content:space-between;">
+                                <h2 class="header-title">Afstand til en ø</h2>
+                                <span style="line-height: 28px;">Opgave 2 giver højst 7 point</span>
+                            </span>
+                        </div>
+                    </div>
+                   <div style="width: 100%;">
+                      <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                <td style="vertical-align: top; width:40px;"></td>
+                                <td style="width: 47%; padding-right: 30px; vertical-align: center;">
+                                    Emilie vil svømme fra en strand ud til en badebro ved en ø, men hun er i tvivl, om hun kan klare svømmeturen. For at finde ud af, hvor langt der er, har hun placeret fire kegler på stranden og foretaget nogle målinger.
+                                </td>
+                                <td>
+                                    <img src="files/opg_2.jpg" alt="" width="100%">
+                                    <span style="font-size: 80%;font-style: italic;width: 100%;display: inline-block; text-align: right;">
+                                        Tegninger: Hans Ole Herbst<br><br>
+                                    </span>
+                                </td>
+                              </tr>
+                              <tr>
+                                  <td style="vertical-align: top; width:40px;"></td>
+                                  <td colspan="2">
+                                      <img src="files/opg_2_2.jpg" alt="" width="100%">
+                                        <span style="font-size: 80%;font-style: italic;width: 100%;display: inline-block; text-align: right;">
+                                              Skitse
+                                          </span>
+                                  </td>
+                              </tr>
+                          </tbody>
+                      </table>
+
+                      <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                  <p style="margin: 0px 0px 5px 50px; word-break: break-all;">På den nederste tegning viser punkterne <i>A</i>, <i>C</i>, <i>D</i> og <i>E</i>, hvor keglerne står, og punktet <i>B</i> viser, hvor badebroen er.
+                                  </p>
+                                  <td style="vertical-align: top; width: 42px;">
+                                      <span class="box blue"><b>2.1</b></span>
+                                  </td>
+
+                                  <td colspan="3">
+                                      <div style="padding-top:calc(0.1em + 2px);">Du skal vise med beregning, at afstanden fra <i>A</i> til <i>C</i> er 2,5 gange så lang som afstanden fra <i>C</i> til <i>D</i>.</div>
+                                  </td>
+                              </tr>
+                          </tbody>
+                      </table>
+
+                      <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                  <td style="vertical-align: top; width: 42px;"><span
+                                          class="box blue"><b>2.2</b></span>
+                                  </td>
+
+                                  <td colspan="3">
+                                      <div style="padding-top:calc(0.1em + 2px);">Forklar, hvorfor hver af de tre vinkler i trekant <i>ABC</i> har samme størrelse som hver af de tre vinkler i trekant <i>DEC</i>.</div>
+                                  </td>
+                              </tr>
+                          </tbody>
+                      </table>
+
+                      <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                  <td style="vertical-align: top; width: 42px;"><span
+                                          class="box blue"><b>2.3</b></span>
+                                  </td>
+
+                                  <td colspan="3">
+                                      <div style="padding-top:calc(0.1em + 2px);">Hvor langt er der fra kegle <i>A</i> til badebroen <i>B</i>?</div>
+                                  </td>
+                              </tr>
+                          </tbody>
+                      </table>
+                    </div>
+					<br><br><br>
+                </div>
+
+                <!--Opgave 3-->
+                <div class="PAGE" data-id="7" data-parentid="0" data-layout="0" data-menutekst="Opgave 3">
+                    <div class="box-group">
+                        <div class="group">
+                            <h1 class="box blue header-number border" style="margin-right:10px;">3</h1>
+                        </div>
+                        <div class="group fill">
+                            <span class="box fill blue border" style="padding:2px 6px;justify-content:space-between;">
+                                <h2 class="header-title">To løbeture</h2>
+                                <span style="line-height: 28px;">Opgave 3 giver højst 6 point</span>
+                            </span>
+                        </div>
+                    </div>
+                    <br />
+                    <div style="position:relative">
+                        <table style="width:100%;">
+                            <tbody>
+                                <tr>
+                                  <td style="vertical-align: top; width:40px;"></td>
+                                  <td style="width: 65%; padding-right: 30px; vertical-align: center;">
+                                      Emilie og Bertram begyndte samtidigt på en løbetur, hvor de fulgte den samme rute. De to grafer viser målinger fra turen.
+                                  </td>
+                                  <td>
+                                      <img src="files/opg_3.jpg" alt="" width="100%">
+                                      <span style="font-size: 80%;font-style: italic;width: 100%;display: inline-block; text-align: right;">
+                                          Foto: Opgavekommissionen i matematik<br><br>
+                                      </span>
+                                  </td>
+                                </tr>
+                                <tr>
+                                    <td style="vertical-align: top; width:40px;"></td>
+                                    <td colspan="2">
+                                        <img src="files/opg_3_2.jpg" alt="Strækning (kilometer). Emilie. Bertram. Tid (minutter)" width="100%">
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+					<div style="width: 100%;">
+                        <table style="padding: 0rem 0rem 3rem 0rem;">
+                            <tbody>
+                                <tr>
+                                    <p style="margin: 0px 0px 5px 50px;">I taleboblerne står begyndelsen på fire sætninger, A, B, C og D.</p>
+                                    <td style="vertical-align: top; width: 42px;"><span
+                                            class="box blue"><b>3.1</b></span>
+                                    </td>
+                                    <td colspan="3">
+                                        <div style="padding-top:calc(0.1em + 2px);">Fortsæt sætningerne, så de hver informerer præcist om det, graferne viser om Emilies og Bertrams løbeture.<br><br>
+										<img src="files/opg_3_3.png" alt="A: Løbeturene sluttede efter... B: Da Emilie og Bertram havde løbet 4 km... C: Gennemsnitsfarten for... D: Forskellen mellem Emilies og Bertrams løb var..." width="90%"></div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+					<br><br><br>
+                </div>
+
+                <!--Opgave 4-->
+                <div class="PAGE" data-id="8" data-parentid="0" data-layout="0" data-menutekst="Opgave 4">
+                    <div class="box-group">
+                        <div class="group">
+                            <h1 class="box blue header-number border" style="margin-right:10px;">4</h1>
+                        </div>
+                        <div class="group fill">
+                            <span class="box fill blue border" style="padding:2px 6px;justify-content:space-between;">
+                                <h2 class="header-title">Opsparing</h2>
+                                <span style="line-height: 28px;">Opgave 4 giver højst 10 point</span>
+                            </span>
+                        </div>
+                    </div>
+                    <table style="width:100%;">
+                      <tr>
+                          <td style="vertical-align: top;width:40px;"></td>
+                          <td>
+                              <div style="padding-top:calc(0.1em + 2px);">Bertram vil gerne spare penge op. Derfor har han sat 7400 kr. ind på en konto. Han får 2,5 % i rente om året og sætter ikke flere penge ind på kontoen.
+                                  <br><br>
+                              </div>
+                          </td>
+                      </tr>
+                      </table>
+                      <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                  <td style="vertical-align: top; width: 42px;"><span
+                                          class="box blue"><b>4.1</b></span>
+                                  </td>
+
+                                  <td colspan="3">
+                                      <div style="padding-top:calc(0.1em + 2px);">Du skal vise med beregning, at Bertram får 185 kr. i rente efter det første år.</div>
+                                  </td>
+                              </tr>
+                          </tbody>
+                      </table>
+                      <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                  <p style="margin: 0px 0px 5px 50px;">Man kan bruge formlen i den blå boks til at beregne, hvor mange penge der står på Bertrams konto efter <i>n</i> år.<br>
+                                      <table style="border-collapse: collapse; width: 40%; margin-left: 30%; background: #CCE0EF;" cellpadding="7" border="1">
+                                          <tr>
+                                              <td><p style="text-align: center; margin-top: 0px;"><i>K</i><sub><i>n</i></sub>&nbsp;=&nbsp;7400&nbsp;&middot;&nbsp;1,025<sup><i>n</i></sup></p><i>n</i> er antal år.<br><i>K</i><sub><i>n</i></sub> er det beløb, der står på kontoen efter <i>n</i> år.</td>
+                                          </tr>
+                                      </table>
+								  	<br>
+                                  </p>
+                              </tr>
+                          </tbody>
+                      </table>
+					  <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                  <td style="vertical-align: top; width: 42px;"><span
+                                          class="box blue"><b>4.2</b></span>
+                                  </td>
+
+                                  <td colspan="3">
+                                      <div style="padding-top:calc(0.1em + 2px);">Hvor mange penge står der på Bertrams konto efter 4 år?</div>
+                                  </td>
+                              </tr>
+                          </tbody>
+                      </table>
+					 <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                  <p style="margin: 0px 0px 5px 50px;">Bertram vil hæve sine penge, når han har fået så mange penge i rente, at der i alt står <span style="display: inline-block;">9000 kr.</span> på kontoen. 
+                                  </p>
+                                  <td style="vertical-align: top; width: 42px;">
+                                      <span class="box blue"><b>4.3</b></span>
+                                  </td>
+
+                                  <td colspan="3">
+                                      <div style="padding-top:calc(0.1em + 2px);">Undersøg, hvor mange år der går, før der står mindst <span style="display: inline-block;">9000 kr.</span> på Bertrams konto.</div>
+                                  </td>
+                              </tr>
+                          </tbody>
+                      </table>
+                      <table style="padding: 0rem 0rem 3rem 0rem;">
+                          <tbody>
+                              <tr>
+                                  <td style="vertical-align: top; width: 42px;"><span
+                                          class="box blue"><b>4.4</b></span>
+                                  </td>
+
+                                  <td colspan="3">
+                                      <div style="padding-top:calc(0.1em + 2px);">Undersøg, hvor mange procent den årlige rente skal være, hvis der skal stå <span style="display: inline-block;">9000 kr.</span> på Bertrams konto allerede efter <span style="display: inline-block;">6 år.</span></div>
+                                  </td>
+                              </tr>
+                          </tbody>
+                      </table>
+					<br><br><br>
+                </div>
+
+                <!--Opgave 5-->
+                <div class="PAGE" data-id="9" data-parentid="0" data-layout="0" data-menutekst="Opgave 5">
+                    <div class="box-group">
+                        <div class="group">
+                            <h1 class="box blue header-number border" style="margin-right:10px;">5</h1>
+                        </div>
+                        <div class="group fill">
+                            <span class="box fill blue border" style="padding:2px 6px;justify-content:space-between;">
+                                <h2 class="header-title">Antal kattekillinger i et kuld</h2>
+                                <span style="line-height: 28px;">Opgave 5 giver højst 8 point</span>
+                            </span>
+                        </div>
+                    </div>
+                    <br />
+					<div style="width: 100%;">
+                        <table style="padding: 0rem 0rem 3rem 0rem;">
+                            <tbody>
+                                <tr>
+                                  <td style="vertical-align: top; width:40px;"></td>
+                                  <td style="width: 65%; padding-right: 30px; vertical-align: center;">
+                                      Bertrams kat skal have killinger, og han er spændt på, hvor mange killinger katten vil få. Bertram har fundet en tabel, der viser sandsynligheder for, hvilket antal killinger katte får i et kuld.
+                                  </td>
+                                  <td>
+                                      <img src="files/opg_5.jpg" alt="" width="100%">
+                                      <span style="font-size: 80%;font-style: italic;width: 100%;display: inline-block; text-align: right;">
+                                          Foto: Opgavekommissionen i matematik<br><br>
+                                      </span>
+                                  </td>
+                                </tr>
+								<tr>
+                                    <td style="vertical-align: top; width:40px;"></td>
+                                    <td colspan="2">
+                                        <table style="width: 100%; border-collapse: collapse;" border="1" cellpadding="7">
+                                            <tbody>
+                                                <tr>
+                                                    <td style="width: 19%; background: #CCE0EF;">Antal killinger</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">1</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">2</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">3</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">4</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">5</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">6</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">7</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">8</td>
+                                                    <td style="width: 9%; background: #CCE0EF; text-align: center;">over 8</td>
+                                                </tr>
+												<tr>
+                                                    <td style="width: 19%;">Sandsynlighed</td>
+                                                    <td style="width: 9%; text-align: center;">0,05</td>
+                                                    <td style="width: 9%; text-align: center;">0,08</td>
+                                                    <td style="width: 9%; text-align: center;">0,15</td>
+                                                    <td style="width: 9%; text-align: center;">0,22</td>
+                                                    <td style="width: 9%; text-align: center;">0,22</td>
+                                                    <td style="width: 9%; text-align: center;">0,15</td>
+                                                    <td style="width: 9%; text-align: center;">0,08</td>
+                                                    <td style="width: 9%; text-align: center;">0,04</td>
+                                                    <td style="width: 9%; text-align: center;">0,01</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div style="width: 100%;">
+                            <table style="padding: 0rem 0rem 3rem 0rem;">
+                                <tbody>
+                                    <tr>
+                                        <td style="vertical-align: top; width: 42px;">
+                                            <span class="box blue"><b>5.1</b></span>
+                                        </td>
+
+                                        <td colspan="3">
+                                            <div style="padding-top:calc(0.1em + 2px);">Hvor stor er sandsynligheden for, at en kat får 7 killinger eller flere i et kuld, ifølge sandsynlighederne i tabellen?</div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <table style="padding: 0rem 0rem 3rem 0rem;">
+                                <tbody>
+                                    <tr>
+										<p style="margin: 0px 0px 5px 50px;">I Bertrams familie har de tre katte, der skal have killinger. Derfor har Bertram lavet et regneark, som man kan bruge til at simulere det samlede antal kattekillinger i de tre kuld. Bertram har lavet 20 simuleringer i regnearket. Diagrammet viser resultatet af Bertrams simuleringer.<br><br>
+											 <img src="files/opg_5_2.jpg" alt="Antal simuleringer. Antal Killinger" width="90%">
+                                        </p>
+                                        <td style="vertical-align: top; width: 42px;"><span
+                                                class="box blue"><b>5.2</b></span>
+                                        </td>
+
+                                        <td colspan="3">
+                                            <div style="padding-top:calc(0.1em + 2px);">Du skal ved hjælp af diagrammet vise, at sandsynligheden, for at de tre katte til sammen får 18 killinger eller flere, er <span style="display: inline-block;">25 %</span> ifølge Bertrams 20 simuleringer.</div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <table style="padding: 0rem 0rem 3rem 0rem;">
+                                <tbody>
+                                    <tr>
+										<p style="margin: 0px 0px 5px 50px;">Bertrams bror påstår, at sandsynligheden, for at de tre katte tilsammen får over 18 killinger, er mindre end <span style="display: inline-block;">25 %.</span></p>
+                                        <td style="vertical-align: top; width: 42px;"><span
+                                                class="box blue"><b>5.3</b></span>
+                                        </td>
+
+                                        <td colspan="3">
+                                            <div style="padding-top:calc(0.1em + 2px);">Brug regnearket KATTEKILLINGER_DEC_2024 til at afgøre, om Bertrams bror har ret.<br>Du kan begrunde dit svar ved at forklare, hvad du har gjort i regnearket.</div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+						</div>
+					<br><br><br>
+                </div>
+
+                <!--Opgave 6-->
+                <div class="PAGE" data-id="10" data-parentid="0" data-layout="0" data-menutekst="Opgave 6">
+                    <div class="box-group">
+                        <div class="group">
+                            <h1 class="box blue header-number border" style="margin-right:10px;">6</h1>
+                        </div>
+                        <div class="group fill">
+                            <span class="box fill blue border" style="padding:2px 6px;justify-content:space-between;">
+                                <h2 class="header-title">Regneopskrift</h2>
+                                <span style="line-height: 28px;">Opgave 6 giver højst 11 point</span>
+                            </span>
+                        </div>
+                    </div>
+                    <table style="width:100%;">
+                        <tr>
+                            <td style="vertical-align: top;width:40px;"></td>
+							<td>
+								<div style="padding-top:calc(0.1em + 2px);">Her er en regneopskrift med fire trin.<br><br>
+								<table style="width: 100%; border-collapse: collapse;" border="1" cellpadding="7">
+									<tbody>
+										<tr>
+											<td style="width: 80%; background: #CCE0EF;">Trin</td>
+											<td style="background: #CCE0EF;">Eksempel</td>
+										</tr>
+										<tr>
+											<td style="width: 80%;">Trin 1: Vælg et helt, positivt tal.</td>
+											<td>3</td>
+										</tr>
+										<tr>
+											<td style="width: 80%;">Trin 2: Vælg endnu et helt, positivt tal.</td>
+											<td>5</td>
+										</tr>
+										<tr>
+											<td style="width: 80%;">Trin 3: Beregn summen af tallene i trin 1 og trin 2.</td>
+											<td>3&nbsp;+&nbsp;5&nbsp;=&nbsp;8</td>
+										</tr>
+										<tr>
+											<td style="width: 80%;">Trin 4: Beregn summen af tallet i trin 2 og resultatet i trin 3.</td>
+											<td>5&nbsp;+&nbsp;8&nbsp;=&nbsp;13</td>
+										</tr>
+									</tbody>
+								</table>
+									<br><br>
+								</div>
+                            </td>
+                        </tr>
+                    </table>
+					<table style="padding: 0rem 0rem 3rem 0rem;">
+                        <tbody>
+                            <tr>
+                                <td style="vertical-align: top; width: 42px;"><span
+                                        class="box blue"><b>6.1</b></span>
+                                </td>
+
+                                <td colspan="3">
+                                    <div style="padding-top:calc(0.1em + 2px);">Hvilket resultat får man i trin 4, hvis man vælger tallet 6 i trin 1 og tallet 8 i trin 2?</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table style="padding: 0rem 0rem 3rem 0rem;">
+                        <tbody>
+                            <tr>
+                                <td style="vertical-align: top; width: 42px;"><span
+                                        class="box blue"><b>6.2</b></span>
+                                </td>
+
+                                <td colspan="3">
+                                    <div style="padding-top:calc(0.1em + 2px);">Giv et eksempel på, hvilke tal man kan vælge i trin 1 og trin 2, hvis resultatet i trin 4 skal blive 19.</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+					
+					<table style="padding: 0rem 0rem 3rem 0rem;">
+                        <tbody>
+                            <tr>
+                                <p style="margin: 0px 0px 5px 50px;">Man kan kalde tallet i trin 1 for <i>a</i> og tallet i trin 2 for <i>b</i>.</p>
+                                <td style="vertical-align: top; width: 42px;"><span
+                                        class="box blue"><b>6.3</b></span>
+                                </td>
+
+                                <td colspan="3">
+                                    <div style="padding-top:calc(0.1em + 2px);">Forklar, hvorfor man kan skrive resultatet i trin 4 som <i>a</i> + 2<i>b</i>.</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+					
+					<table style="padding: 0rem 0rem 3rem 0rem;">
+                        <tbody>
+                            <tr>
+                                <td style="vertical-align: top; width: 42px;"><span
+                                        class="box blue"><b>6.4</b></span>
+                                </td>
+
+                                <td colspan="3">
+                                    <div style="padding-top:calc(0.1em + 2px);">Du skal undersøge, hvilke forskellige værdier <i>a</i> og <i>b</i> kan have, hvis resultatet i trin 4 skal blive 11.</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+					<br><br><br>
+                </div>
+
+                <!--Opgave 7-->
+                <div class="PAGE" data-id="11" data-parentid="0" data-layout="0" data-menutekst="Opgave 7">
+                    <div class="box-group">
+                        <div class="group">
+                            <h1 class="box blue header-number border" style="margin-right:10px;">7</h1>
+                        </div>
+                        <div class="group fill">
+                            <span class="box fill blue border" style="padding:2px 6px;justify-content:space-between;">
+                                <h2 class="header-title">Arealer af figurer</h2>
+                                <span style="line-height: 28px;">Opgave 7 giver højst 8 point</span>
+                            </span>
+                        </div>
+                    </div>
+                    <table style="width:100%;">
+                        <tr>
+                            <td style="vertical-align: top;width:40px;"></td>
+							<td>
+								<div style="padding-top:calc(0.1em + 2px);">Tegningen viser nogle figurer, der er sat sammen, så de bl.a. danner
+									<li>kvadratet A,</li>
+                                    <li>den ligebenede trekant B</li>
+                                    <li>den ligebenede trekant C</li>
+                                    <li>halvcirklen D</li>
+                                    <li>og cirkelafsnittet E.</li>
+									<br><br>
+									<img src="files/opg_7.jpg" alt="" style="width: 50%; margin-left: 25%;">
+									<br><br>
+								</div>
+                            </td>
+                        </tr>
+                    </table>
+					<table style="padding: 0rem 0rem 3rem 0rem;">
+                        <tbody>
+                            <tr>
+                                <td style="vertical-align: top; width: 42px;"><span
+                                        class="box blue"><b>7.1</b></span>
+                                </td>
+
+                                <td colspan="3">
+                                    <div style="padding-top:calc(0.1em + 2px);">Beregn arealet af figur A, B, C, D og E. Du skal begrunde dine resultater med regneudtryk og ikke kun med mål fra et geometriprogram.</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+					<br><br><br>
+                </div>
+
+                <!--Mellemrum-->
+                <div class="PAGE" data-id="12" data-parentid="0" data-layout="0" data-menutekst=""></div>
+
+                <!--Regneark til opgave 5-->
+                <div class="PAGE" data-id="13" data-parentid="0" data-layout="0" data-menutekst="Regneark til opgave 5">
+					<div class="box-group">
+                        <!--<div class="group">
+                            <h1 class="box blue header-number border" style="margin-right:10px;">&nbsp;&nbsp;</h1>
+                        </div>-->
+                        <div class="group fill" style="width: 100%;">
+                            <span class="box fill blue border" style="padding:2px 6px;justify-content:space-between;">
+                                <h2 class="header-title">Regneark til opgave 5</h2>
+                                <span style="line-height: 28px;">&nbsp;</span>
+                            </span>
+                        </div>
+                    </div>
+					<br>
+                    <a class="pdfLink" id="pdfLink13" href="files/KILLINGER_DEC_2024.xlsx" target="_blank">Excel</a>
+					<br><br><br>
+					Du kan tilgå regnearket som en Sheets-fil via linket nedenfor, hvis I anvender Sheets-filer på din skole.
+					<br><br>
+					<a href="https://docs.google.com/spreadsheets/d/1IK8Xyx8HJ-5mj4yzu3XDwscT0u350pk2rcL6dsP1ByI/copy" target="_blank">Google Sheets</a>
+				</div>     
+		
+               <div class="PAGE" data-id="9999" data-parentid="0" data-layout="0"
+                    data-menutekst="Prøvesættet er underlagt ophavsret. Læs mere her."
+                    style="display: table-cell; width: 955px;">
+                    <div class="ophavsret"
+                        style="border: solid black 1px; padding: 25px 25px 10px; font-style: italic; line-height: 1.4;"
+                        data-mce-style="border: solid black 1px; padding: 25px 25px 10px; font-style: italic; line-height: 1.4;">
+                        <h2><i>Det følgende er ikke en del af prøven:</i></h2>
+                        <p><i>Dette prøvesæt er omfattet af ophavsretten, jf. ophavsretslovens &sect; 1.<br><br>
+                                Prøvesættet må alene anvendes til den på prøvesættet anførte prøve.<br><br>
+                                Al anden anvendelse af prøvesættet, herunder visning eller deling f.eks. via
+                                internettet, sociale medier, portaler og bøger, udgør en krænkelse af Børne- og
+                                Undervisningsministeriets og evt. tredjemands ophavsret og er ikke tilladt.<br><br>
+                                Overtrædelse af ophavsretten kan være erstatningspådragende og/eller strafbart.<br><br>
+                                Prøvesættet kan dog, efter at prøven er afsluttet, anvendes til undervisningsbrug på
+                                uddannelser m.v. omfattet af den lovgivning, som Styrelsen for Undervisning og Kvalitet
+                                administrerer.</i></p>
+                    </div>
+                </div>
+
+            </div> <!-- END CONTENT -->
+        </div> <!-- END MAIN -->
+    </div>
+    <script type="text/javascript" src="js/scrollbar.js" defer></script>
+</body>
+
+</html>
